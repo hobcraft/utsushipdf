@@ -40,7 +40,7 @@ It happens once per folder. If you declined, convert again and the same window a
 ### Excel shows “Grant File Access” for Excel files
 
 That is Excel’s own check before it writes a PDF into the folder.
-Click Select…, keep the folder as it is, and click Grant Access. Excel remembers it, so it happens once per folder.
+Click Select..., keep the folder as it is, and click Grant Access. Excel remembers it, so it happens once per folder.
 
 ### macOS asked to “control” an app
 
