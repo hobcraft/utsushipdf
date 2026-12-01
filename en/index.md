@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Convert Office and iWork files to PDF on your Mac
-description: "Utsushi PDF batch-converts Word, Excel, PowerPoint, Pages, Keynote and Numbers files into individual PDFs by drag and drop."
+description: "Batchpress batch-converts Word, Excel, PowerPoint, Pages, Keynote and Numbers files into individual PDFs by drag and drop."
 lang: en_US
 permalink: /en/
 ---
 
-# Utsushi PDF
+# Batchpress
 
 A macOS app that batch-converts Word, Excel, PowerPoint, Pages, Keynote and Numbers
 files into **individual** PDFs by drag and drop (one file in, one PDF out — files are
@@ -21,6 +21,14 @@ never merged).
 - Converts many files at once
 - Lets you choose where PDFs go: next to the original, or a folder you pick
 - Never overwrites an existing file with the same name — it saves alongside it with a number instead
+
+## Price
+
+Free to download. The free version converts up to 3 files at a time, 10 times in total.
+A one-time purchase (US$7.99 in the US; the price shown in the App Store applies elsewhere) unlocks
+unlimited conversions — no subscription.
+
+If you bought version 1.0 when it was a paid app, everything is already unlocked for you.
 
 ## Requirements
 

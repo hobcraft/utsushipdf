@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Support
-description: "Support and frequently asked questions for Utsushi PDF, the batch document-to-PDF converter for Mac."
+description: "Support and frequently asked questions for Batchpress, the batch document-to-PDF converter for Mac."
 lang: en_US
 permalink: /en/support/
 ---
 
-# Utsushi PDF Support
+# Batchpress Support
 
 Questions, bug reports and requests are all welcome. Please email us.
 
@@ -22,6 +22,22 @@ We reply within a few days. For a bug report, it helps a lot to include:
 - what you did, and what happened
 
 ## Frequently asked
+
+### What does the free version include?
+
+The free version converts up to 3 files at a time, 10 times in total. The number left is shown at the
+bottom right of the window. If you pick more than 3 files, you can convert just the first 3.
+A one-time purchase removes both limits.
+
+### I already bought it. How do I get it back on another Mac?
+
+Click the remaining-count link at the bottom right (or drop more than 3 files), then click
+“Restore Purchase”. Use the same Apple Account you bought it with.
+
+### I bought version 1.0. Do I have to pay again?
+
+No. If you bought 1.0 when it was a paid app, everything stays unlocked. If it still shows the
+free limit, click “Restore Purchase” while connected to the internet.
 
 ### Does it change the original file?
 
@@ -50,7 +66,7 @@ If you decline, that format can’t be converted. Nothing about the file’s con
 ### I declined and now it won’t convert
 
 Click “Open Settings” on the results screen to jump to the right page in System Settings.
-Turn on Utsushi PDF there, then click “Convert Again”.
+Turn on Batchpress there, then click “Convert Again”.
 
 ### Can I choose files without dragging?
 

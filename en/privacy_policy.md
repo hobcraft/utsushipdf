@@ -1,27 +1,34 @@
 ---
 layout: default
 title: Privacy Policy
-description: "Utsushi PDF collects no personal information. Everything it handles stays on your Mac."
+description: "Batchpress collects no personal information. Everything it handles stays on your Mac."
 lang: en_US
 permalink: /en/privacy/
 ---
 
-# Utsushi PDF Privacy Policy
+# Batchpress Privacy Policy
 
-Last updated: September 23, 2026
+Last updated: December 1, 2026
 
-Utsushi PDF (“the app”) collects no personal information.
+Batchpress (“the app”, called Utsushi PDF in Japanese) collects no personal information.
 
 ## Information collected
 
 The app never sends any information off your Mac — no identifying information, no usage
 statistics, no crash data. It contains no analytics and no advertising SDK. There is no
-account to create. The app has no networking feature at all.
+account to create. The only time the app goes online is to check or make the in-app purchase
+through Apple's App Store (see below).
 
 If you have allowed “Share with App Developers” in macOS system settings, crash reports
 may be shared with the developer through Apple when the app crashes. That sharing is a
 macOS feature, not something the app does — you can change it under System Settings →
 Privacy & Security → Analytics & Improvements.
+
+## In-app purchase
+
+The one-time purchase is processed entirely by Apple. The app only asks the App Store whether this
+Apple Account has bought it; it never sees your name, email address or payment details.
+The number of free conversions you have used is stored only on your Mac (in the macOS Keychain).
 
 ## What stays on your Mac
 
