@@ -8,8 +8,6 @@ permalink: /en/privacy/
 
 # Batchpress Privacy Policy
 
-Last updated: December 1, 2026
-
 Batchpress (“the app”, called Utsushi PDF in Japanese) collects no personal information.
 
 ## Information collected
@@ -58,3 +56,5 @@ There is nothing to share, since the app sends no information anywhere.
 ## Contact
 
 Questions about this policy can be sent through the [support page]({{ site.baseurl }}/en/support/).
+
+Last updated: December 1, 2026
