@@ -4,6 +4,8 @@ title: Utsushi PDF
 permalink: /
 ---
 
+[← hobcraft のアプリ一覧](https://hobcraft.github.io/)
+
 # Utsushi PDF
 
 Word・Excel・PowerPoint・Pages・Keynote・Numbers を、ドラッグ&ドロップで
@@ -32,3 +34,5 @@ macOS 14.0 以降／Apple シリコン・Intel の両方に対応。
 - [サポート・よくある質問]({{ site.baseurl }}/support/)
 - [プライバシーポリシー]({{ site.baseurl }}/privacy/)
 - [English]({{ site.baseurl }}/en/)
+
+<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>

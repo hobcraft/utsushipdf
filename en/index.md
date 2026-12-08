@@ -6,6 +6,8 @@ lang: en_US
 permalink: /en/
 ---
 
+[← All apps by hobcraft](https://hobcraft.github.io/en/)
+
 # Batchpress
 
 A macOS app that batch-converts Word, Excel, PowerPoint, Pages, Keynote and Numbers
@@ -39,3 +41,5 @@ macOS 14.0 or later. Works on both Apple silicon and Intel Macs.
 - [Support and FAQ]({{ site.baseurl }}/en/support/)
 - [Privacy Policy]({{ site.baseurl }}/en/privacy/)
 - [日本語のページ]({{ site.baseurl }}/)
+
+<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>
